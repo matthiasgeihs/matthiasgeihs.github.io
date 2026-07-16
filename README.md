@@ -14,6 +14,7 @@ App ID authorized: `L75E87PJ6F.io.metamask.MetaMask`
    ```
    .nojekyll
    .well-known/apple-app-site-association
+   .well-known/assetlinks.json
    ```
    The `.nojekyll` file is required — GitHub Pages/Jekyll ignores dot-folders
    like `.well-known` without it.
@@ -29,9 +30,20 @@ App ID authorized: `L75E87PJ6F.io.metamask.MetaMask`
 ```json
 {
   "webcredentials": {
-    "apps": ["L75E87PJ6F.io.metamask.MetaMask"]
+    "apps": ["L75E87PJ6F.com.matthiasgeihs.metamask"]
   }
 }
+```
+
+## Android Digital Asset Links
+
+`assetlinks.json` authorizes the local MetaMask debug build (`io.metamask`,
+debug keystore SHA-256) to create passkeys with `rpId = matthiasgeihs.github.io`.
+
+Verify after deploy:
+
+```bash
+curl -i https://matthiasgeihs.github.io/.well-known/assetlinks.json
 ```
 
 ## On the device

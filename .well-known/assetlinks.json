@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.metamask",
+      "sha256_cert_fingerprints": [
+        "6F:9F:44:4A:F1:CB:1F:F7:C0:D7:79:1A:F2:E7:75:FD:DF:4D:48:90:06:42:64:76:40:E2:25:78:35:54:EC:F9"
+      ]
+    }
+  }
+]
