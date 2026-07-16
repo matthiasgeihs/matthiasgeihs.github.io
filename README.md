@@ -40,6 +40,11 @@ App ID authorized: `L75E87PJ6F.io.metamask.MetaMask`
 `assetlinks.json` authorizes the local MetaMask debug build (`io.metamask`,
 debug keystore SHA-256) to create passkeys with `rpId = matthiasgeihs.github.io`.
 
+Android passkeys require **both** `get_login_creds` and `handle_all_urls` in
+`assetlinks.json` (see [Google codelab](https://codelabs.developers.google.com/seamless-credential-sharing)).
+The debug MetaMask app also declares this association via `asset_statements` in
+`android/app/src/debug/`.
+
 Verify after deploy:
 
 ```bash
